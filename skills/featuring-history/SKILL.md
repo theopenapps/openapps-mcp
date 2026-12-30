@@ -1,6 +1,7 @@
 ---
 name: featuring-history
 description: See which apps a store featured on its home page, where and for how long. Use when the user asks who got featured, what is on a store's home shelves, or how long an app stayed featured.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user asks about the apps a store puts on its home page. The user's own instructions come first.

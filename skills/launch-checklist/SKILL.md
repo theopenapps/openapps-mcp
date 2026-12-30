@@ -1,6 +1,7 @@
 ---
 name: launch-checklist
 description: Check a store's listing rules and the category's listings before submitting an app. Use when the user is about to submit or publish an app, connector or plugin to ChatGPT, Claude, Cursor or Grok Bot and asks what the store requires or how top apps word their listings.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user is getting an app ready for an AI app store's review. The user's own instructions come first.

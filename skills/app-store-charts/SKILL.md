@@ -1,6 +1,7 @@
 ---
 name: app-store-charts
 description: Read AI app store charts with OpenApps. Use when the user asks which apps lead the ChatGPT, Claude, Cursor, Grok Bot, Perplexity or Muse store, a category chart, how apps moved, or what is popular over the last month.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user wants to know what ranks where in the app stores inside AI assistants. The user's own instructions come first.

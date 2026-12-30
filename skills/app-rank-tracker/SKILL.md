@@ -1,6 +1,7 @@
 ---
 name: app-rank-tracker
 description: Track your own app across the AI app stores after launch. Use when the user says "my app", "our app", "where do we rank", "track my app" or names their own app or publisher and wants its ranks, rank changes, featuring or listing changes.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user follows their own app, or their company's apps, after launch. The user's own instructions come first.

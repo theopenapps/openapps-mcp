@@ -1,6 +1,7 @@
 ---
 name: mcp-server-audit
 description: Study the MCP servers behind AI app store listings with OpenApps. Use when the user asks which tools an app's MCP server exposes, how its toolset changed, or how a server's tools compare with other open servers.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user studies MCP tool design or follows a server's tools. The user's own instructions come first.
