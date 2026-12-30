@@ -12,6 +12,8 @@ The server is hosted by The Open Apps, Inc.; there is nothing to install or buil
 - Auth: none needed. Signing in to an OpenApps account with OAuth 2.1 (scope `catalog:read`) is optional.
 - Docs: https://theopenapps.com/docs/mcp
 
+[![OpenApps MCP connector](https://glama.ai/mcp/connectors/com.theopenapps/openapps/badges/score.svg)](https://glama.ai/mcp/connectors/com.theopenapps/openapps)
+
 ## Connect
 
 Each store listing has its own address; every address serves the same OpenApps data.
@@ -38,6 +40,12 @@ Codex:
 
 ```sh
 codex mcp add openapps --url https://theopenapps.com/mcp
+```
+
+Grok Build (installs the plugin with its skills):
+
+```sh
+grok plugin install theopenapps/openapps-mcp --trust
 ```
 
 Gemini CLI:
