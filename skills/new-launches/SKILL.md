@@ -1,6 +1,7 @@
 ---
 name: new-launches
 description: See which apps just launched in an AI app store. Use when the user asks what's new, what launched this week or month, or which new apps entered a category.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user asks about new apps in the ChatGPT, Claude, Cursor, Grok Bot, Perplexity or Muse store. The user's own instructions come first.

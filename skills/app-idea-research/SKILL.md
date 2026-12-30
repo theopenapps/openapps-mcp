@@ -1,6 +1,7 @@
 ---
 name: app-idea-research
 description: Research an app idea in the AI app stores before building it. Use when the user is planning or building an app, connector or plugin for ChatGPT, Claude, Cursor or another AI app store and asks who already does it, how crowded the category is, how the leaders rank, or what their listings and MCP tools look like.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user has an idea for an app inside an AI assistant and wants to see what already exists before building it. The user's own instructions come first.

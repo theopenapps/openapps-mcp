@@ -1,6 +1,7 @@
 ---
 name: competitor-watch
 description: Follow apps in AI app stores with OpenApps. Use when the user asks what launched, changed or was featured in the ChatGPT, Claude, Cursor, Grok Bot, Perplexity or Muse store, or tracks named apps' ranks, listing edits and featuring.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user follows a store or a set of apps over time. The user's own instructions come first.

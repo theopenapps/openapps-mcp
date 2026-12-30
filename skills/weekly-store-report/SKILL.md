@@ -1,6 +1,7 @@
 ---
 name: weekly-store-report
 description: Write a weekly report on one AI app store. Use when the user asks for a weekly summary, digest or report of a store, such as its top movers, launches, featuring and listing changes.
+compatibility: Requires a connected OpenApps MCP server; no account needed. Setup at https://github.com/theopenapps/openapps-mcp#connect
 ---
 
 Use this skill when the user wants one store's week in a single report. The user's own instructions come first.
